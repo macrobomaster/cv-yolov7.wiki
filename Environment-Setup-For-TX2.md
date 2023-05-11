@@ -68,3 +68,6 @@ $ sudo -H pip3 install torchvision-0.11.0a0+fa347eb-cp36-cp36m-linux_aarch64.whl
 # clean up
 $ rm torchvision-0.11.0a0+fa347eb-cp36-cp36m-linux_aarch64.whl
 ```
+
+## Useful Links
+https://qengineering.eu/install-pytorch-on-jetson-nano.html
